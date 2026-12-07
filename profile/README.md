@@ -24,6 +24,10 @@ Feel free to drop by and greet us on our GitHub discussion or Discord chat. You 
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/apiaddicts)
 
+  # 🛠️ Security tools
+| 🎁 Tool  | 📚 Description | 🤖 Technology |
+|---|---|---|
+| [wazuh-apisix-rules](https://github.com/apiaddicts/wazuh-apisix-rules/tree/main) | Custom Wazuh detection rules for Apache APISIX | ![xml](https://img.shields.io/badge/xml-005FAD.svg?style=flat&logo=xml&logoColor=white) |
   # 🛠️ Skills
 | 🎁 Tool  | 📚 Description | 🤖 Technology |
 |---|---|---|
@@ -88,6 +92,7 @@ The last release are:
 | [openapi2postman](https://github.com/apiaddicts/openapi2postman) | Update | ![GitHub release](https://img.shields.io/github/v/release/apiaddicts/openapi2postman?style=for-the-badge&color=orange) | ![GitHub Release Date](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/apiaddicts/openapi2postman/releases/latest&query=$.published_at&label=released&style=for-the-badge&color=green) |
 | [openapi2soapui-skills](https://github.com/apiaddicts/openapi2soapui-skills) | New project | ![GitHub release](https://img.shields.io/github/v/release/apiaddicts/openapi2soapui-skills?style=for-the-badge&color=orange) | ![GitHub Release Date](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/apiaddicts/openapi2soapui-skills/releases/latest&query=$.published_at&label=released&style=for-the-badge&color=green) |
 | [apigen-skills](https://github.com/apiaddicts/apigen-skills) | New project | ![GitHub release](https://img.shields.io/github/v/release/apiaddicts/apigen-skills?style=for-the-badge&color=orange) | ![GitHub Release Date](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/apiaddicts/apigen-skills/releases/latest&query=$.published_at&label=released&style=for-the-badge&color=green) |
+| [wazuh-apisix-rules](https://github.com/apiaddicts/wazuh-apisix-rules) | New project | ![GitHub release](https://img.shields.io/github/v/release/apiaddicts/wazuh-apisix-rules?style=for-the-badge&color=orange) | ![GitHub Release Date](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/repos/apiaddicts/wazuh-apisix-rules/releases/latest&query=$.published_at&label=released&style=for-the-badge&color=green) |
 
 ## Roadmap
 The next releases are:
